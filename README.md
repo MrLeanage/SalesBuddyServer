@@ -6,6 +6,10 @@
 
 SalesBuddy server-side component with Java RMI service packages and JavaFX interface resources.
 
+## Project Purpose
+
+Support store-related requests, book and store discovery, and feedback through a paired desktop client and server. The intended value is to connect users with store information and give administrators a central place to manage requests and records, as suggested by the checked-in modules.
+
 ## Related component
 
 [SalesBuddy Client](https://github.com/MrLeanage/SalesBuddyClient)
